@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tasty Bite Restaurant — delicious food, unforgettable moments. Explore our menu and order on WhatsApp.">
+  <title>Tasty Bite Restaurant | Delicious Food, Unforgettable Moments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="announcement">FRESHLY PREPARED · MADE WITH LOVE <span> | </span> OPEN DAILY 8:00 AM – 10:00 PM</div>
+  <header class="header">
+    <nav class="nav container">
+      <a class="brand" href="#home"><span class="brand-icon">TB</span><span>Tasty<span class="orange">Bite</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#menu">Our Menu</a><a href="#about">About</a><a href="#contact">Contact</a>
+        <button class="cart-nav" id="openCart">Your Order <span id="cartCount">0</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> WELCOME TO TASTY BITE</p>
+          <h1>Delicious food.<br><em>Unforgettable</em><br>moments.</h1>
+          <p class="hero-description">Good food brings people together. Discover your new favourite meal, freshly prepared and served with a smile.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#menu">Explore Our Menu <span>↗</span></a><a class="btn btn-outline" href="#about">Our Story</a></div>
+          <div class="hero-rating"><span>★★★★★</span> Made fresh. Served with care.</div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>GOOD TASTE STARTS HERE</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="promise">
+      <div class="container promise-grid">
+        <div><span class="promise-icon">✦</span><b>Fresh ingredients</b><small>Quality you can taste</small></div>
+        <div><span class="promise-icon">♨</span><b>Prepared with care</b><small>Made fresh when you order</small></div>
+        <div><span class="promise-icon">♡</span><b>Good food, good mood</b><small>Every meal, a little moment</small></div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow dark">A LITTLE SOMETHING FOR EVERYONE</p><h2>Explore our <em>menu.</em></h2></div>
+          <p>From quick bites to satisfying favourites, find something delicious to make your day.</p>
+        </div>
+        <div class="filters" id="filters">
+          <button class="filter active" data-category="all">All items</button>
+          <button class="filter" data-category="Breakfast">Breakfast</button>
+          <button class="filter" data-category="Lunch">Lunch</button>
+          <button class="filter" data-category="Dinner">Dinner</button>
+          <button class="filter" data-category="Fast Foods">Fast Foods</button>
+          <button class="filter" data-category="Drinks">Drinks</button>
+          <button class="filter" data-category="Desserts">Desserts</button>
+        </div>
+        <div class="food-grid" id="foodGrid"></div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-photo-wrap">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1100&q=85" alt="Beautifully presented restaurant meal" class="about-photo">
+          <div class="photo-stamp">MADE<br>WITH<br>LOVE</div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow dark">MORE THAN JUST A MEAL</p>
+          <h2>Food tastes better when it brings us <em>together.</em></h2>
+          <p>At Tasty Bite, we believe the best moments happen around good food. Our kitchen is inspired by familiar favourites, fresh ingredients and the joy of sharing a delicious meal.</p>
+          <p>Whether you're stopping by for a quick bite or ordering a meal to enjoy at home, we're happy to serve you.</p>
+          <a class="text-link" href="#contact">Come say hello ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="container quote-inner"><span class="quote-mark">“</span><h2>Great food is the <em>happiness</em><br>you can taste.</h2><p>YOUR TABLE, YOUR MOMENT, YOUR TASTY BITE.</p></div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow dark">WE'D LOVE TO HEAR FROM YOU</p><h2>Let's make it <em>delicious.</em></h2></div>
+          <p>Questions, special requests or a craving you need to satisfy? Get in touch.</p>
+        </div>
+        <div class="contact-grid">
+          <article class="contact-card"><span>☎</span><h3>Call us</h3><p>+254 115430100</p><a href="tel:+254115430100">Give us a call ↗</a></article>
+          <article class="contact-card"><span>◷</span><h3>Opening hours</h3><p>Monday – Sunday<br>8:00 AM – 10:00 PM</p><small>Hours may vary on public holidays.</small></article>
+          <article class="contact-card"><span>⌖</span><h3>Visit us</h3><p>Kenya</p><a href="https://www.google.com/maps/search/restaurants+near+me" target="_blank" rel="noopener">Find a location ↗</a></article>
+        </div>
+      </div>
+    </section>
+  </main>
+<footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-icon">TB</span><span>Tasty<span class="orange">Bite</span></span></a><p>© <span id="year"></span> Tasty Bite Restaurant. Made for good moments.
+<span class="powered-by"><img src="assets/jtech-logo.svg" alt="J-tech Software Technologies logo" class="jtech-logo"><span>powered by J-tech software technologies</span></span>
+<span class="dev-contact">Website enquiries: <a href="mailto:jefffwaithaka802@gmail.com">jefffwaithaka802@gmail.com</a></span></p><a href="#home">Back to top ↑</a></div></footer> <button class="floating-cart" id="floatingCart" aria-label="Open your order">🛒 <span id="floatingCount">0</span></button>
+  <div class="cart-backdrop" id="cartBackdrop">
+    <aside class="cart-panel" aria-label="Your order">
+      <div class="cart-heading"><div><p class="eyebrow dark">YOUR SELECTION</p><h2>Your order</h2></div><button class="close-cart" id="closeCart" aria-label="Close cart">×</button></div>
+      <div class="cart-items" id="cartItems"><p class="empty-cart">Your basket is waiting for something tasty.</p></div>
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">KES 0</strong></div>
+      <form id="checkoutForm" class="checkout">
+        <h3>Where should we send it?</h3>
+        <input name="customer" placeholder="Your full name" required>
+        <input name="phone" placeholder="Phone number (e.g. 07...)" required>
+        <input name="location" placeholder="Delivery location / estate" required>
+        <select name="fulfilment"><option>Delivery</option><option>Pickup</option></select>
+        <textarea name="notes" rows="2" placeholder="Extra instructions (optional)"></textarea>
+        <button class="btn btn-primary full" type="submit">Order on WhatsApp ↗</button>
+        <small>Your order details will open in WhatsApp for confirmation. No online payment is collected on this demo site.</small>
+        <p id="checkoutMessage" role="status"></p>
+      </form>
+    </aside>
+  </div>
+  <script src="assets/script.js"></script>
+</body>
+</html>
